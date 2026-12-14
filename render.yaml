@@ -1,0 +1,22 @@
+# One web service serves the React build and the Express API.
+# Enter the Atlas URI with a database name in Render's private setup prompt.
+services:
+  - type: web
+    name: kerewatch-bengaluru
+    runtime: node
+    region: singapore
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "24.21.0"
+      - key: NODE_ENV
+        value: production
+      - key: DEMO_MODE
+        value: "false"
+      - key: TRUST_PROXY_HOPS
+        value: "1"
+      - key: MONGODB_URI
+        sync: false

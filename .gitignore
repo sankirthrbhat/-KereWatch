@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.data/
+.cache/
+*.log
+.DS_Store
+Thumbs.db
+coverage/
+docs/KereWatch-demo.mp4

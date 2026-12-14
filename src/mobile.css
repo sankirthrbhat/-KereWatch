@@ -1,0 +1,163 @@
+@media (max-width:1180px) {
+  .wrap { width:94% }
+  nav { gap:2px }
+  nav button { padding:11px 12px; font-size:13px }
+  .metric { padding:18px 16px; gap:12px }
+  .metrics { gap:12px }
+  .legend { column-gap:16px }
+  .legend button { font-size:12px; gap:6px }
+  .panel { padding-inline:21px }
+  .overview-grid { gap:18px; grid-template-columns:minmax(0,1.5fr) minmax(355px,1fr) }
+  .report-row { gap:12px }
+  .tools { gap:10px }
+  .lake-grid { grid-template-columns:repeat(3,minmax(0,1fr)) }
+  .hero { background-image:linear-gradient(90deg,#e5f9fff5,#ebfaffc9 32%,transparent 63%),url('/lake.webp') }
+}
+@media (max-width:975px) {
+  .brand { font-size:22px }
+  .brand img { width:34px }
+  nav button { padding:10px; gap:5px }
+  .user-name,.divider { display:none }
+  .sign-in { padding:9px 13px }
+  .tools { gap:5px }
+  .panel { padding-inline:18px }
+  .panel-top h2 { font-size:18px }
+  .metrics { margin-inline:1%; gap:10px }
+  .metric { padding:17px 12px; gap:9px }
+  .tile { width:40px; height:40px; border-radius:12px }
+  .tile svg { width:21px }
+  .metric-copy { font-size:13px }
+  .metric-copy b { font-size:27px }
+  .overview-grid { grid-template-columns:minmax(0,1fr) 310px; gap:15px }
+  .thumb { width:49px; height:49px; border-radius:11px }
+  .report-row { gap:10px }
+  .row-body strong { font-size:14px }
+  .meta { font-size:12px; gap:3px }
+  .recent .row-arrow { display:none }
+  .legend { column-gap:11px }
+  .legend i { width:8px; height:8px }
+  .legend button { font-size:11px; gap:5px }
+  .legend strong { font-size:12px }
+  .chart { width:158px }
+  .badge { font-size:11px; padding:5px 8px; gap:5px }
+  .hero p { max-width:335px }
+  .filters { grid-template-columns:repeat(3,minmax(0,1fr)) }
+  .search { grid-column:1/-1 }
+  .lake-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .shortcut { padding:14px }
+  .shortcut strong { font-size:15px }
+  .lake-window { width:84px; height:59px }
+}
+@media (max-width:820px) {
+  .wrap { width:92% }
+  .header-inner { flex-wrap:wrap; height:auto; gap:6px; padding:12px 0 }
+  .tools { order:2; gap:10px }
+  .user-name { display:block }
+  nav { order:3; width:100%; justify-content:space-between }
+  nav button { flex:1; gap:7px }
+  .metric { flex-direction:column; align-items:flex-start; padding:14px }
+  .metric-copy b { font-size:26px }
+  .metrics { margin-top:-15px; margin-bottom:17px }
+  .hero { min-height:245px; background-position:74% center }
+  .hero-copy { padding:25px 4.1% 36px }
+  .hero h1 { font-size:37px }
+  .hero p { max-width:320px }
+  .overview-grid { grid-template-columns:minmax(0,1fr) }
+  .thumb { width:54px; height:52px }
+  .recent .row-arrow { display:block }
+  .panel { padding:18px 22px 8px }
+  .breakdown { padding-bottom:22px }
+  .chart-layout { flex-direction:row; justify-content:space-evenly }
+  .chart { flex:none; width:180px }
+  .legend { width:auto; flex:1; max-width:330px; grid-template-columns:1fr; gap:6px }
+  .legend button { gap:10px; font-size:13px }
+  .row-category { display:none }
+  main { padding-top:18px }
+}
+@media (max-width:600px) {
+  .wrap { width:calc(100% - 30px) }
+  .header-inner { padding:9px 0 6px; gap:7px }
+  .brand { font-size:21px; gap:4px }
+  .brand img { width:32px }
+  .tools { gap:5px }
+  .sign-in { font-size:13px; gap:5px }
+  .user-name { display:none }
+  .avatar { width:34px; height:34px }
+  nav { gap:2px }
+  nav button { flex-direction:column; font-size:11px; padding:8px 0; gap:3px; border-radius:11px }
+  nav svg { width:17px; height:17px }
+  main { padding-top:14px }
+  .hero { border-radius:22px; min-height:278px; align-items:flex-start;
+    background-image:linear-gradient(118deg,#e1f8fff7 20%,#e1f8ffaa 46%,#e1f8ff00 70%),url('/lake.webp');
+    background-size:cover, auto 80%; background-color:#dcf7ff; background-position:center, 94% 100%;
+    background-repeat:no-repeat }
+  .hero:before { content:""; position:absolute; inset:0; z-index:-1; border-radius:inherit; background:linear-gradient(#d9f7ff 21%,transparent 46%) }
+  .location { padding:5px 10px; font-size:11px }
+  .location svg { width:13px }
+  .hero-copy { padding:20px }
+  .hero h1 { font-size:clamp(27px,7.3vw,36px); margin:10px 0 6px }
+  .hero p { font-size:13px; line-height:1.5; max-width:63%; color:#24475b; font-weight:650 }
+  .primary,.secondary { padding:11px 15px; font-size:13px; min-height:42px; gap:6px; border-radius:12px }
+  .hero .primary { margin-top:19px }
+  .metrics { grid-template-columns:repeat(2,minmax(0,1fr)); margin:-23px 6px 16px }
+  .metric { flex-direction:row; align-items:center; padding:13px 12px; border-radius:17px; gap:10px }
+  .metric-copy { font-size:12px }
+  .metric-copy b { font-size:24px; margin-top:3px }
+  .tile { width:37px; height:37px }
+  .ripple { width:29%; height:37% }
+  .glass:not(.metric) { border-radius:20px }
+  .panel { padding:14px 15px 5px }
+  .panel-top { margin-bottom:1px }
+  .panel-top h2 { font-size:17px }
+  .link { font-size:12px; gap:4px }
+  .report-row { gap:9px; padding:14px 0 }
+  .recent .row-arrow,.row-arrow { display:none }
+  .thumb { width:44px; height:46px; border-radius:10px }
+  .row-body strong { font-size:13px; white-space:normal; overflow-wrap:anywhere }
+  .meta { font-size:11px; flex-wrap:wrap; margin-top:4px }
+  .meta i { margin-inline:2px }
+  .meta svg { width:11px }
+  .badge { font-size:10px; gap:4px; padding:5px 7px }
+  .badge:before { width:5px; height:5px }
+  .chart-layout { padding:12px 0 15px; gap:14px }
+  .chart { width:43% }
+  .chart b { font-size:26px }
+  .chart span { font-size:11px }
+  .legend button { font-size:11px; gap:6px }
+  .aside { gap:15px }
+  .page-title { margin:10px 0 17px; flex-wrap:wrap }
+  .page-title h1 { font-size:28px }
+  .page-title p { font-size:13px }
+  .filters { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px }
+  .filters select:last-child { grid-column:1/-1 }
+  .filters select,.filters input { font-size:13px }
+  .result-top { gap:6px; flex-wrap:wrap; font-size:12px }
+  .result-top select { font-size:12px; max-width:128px }
+  .lake-grid { gap:12px }
+  .lake-info { padding:13px }
+  .lake-info strong { font-size:15px; overflow-wrap:anywhere }
+  .counts { gap:3px; font-size:11px; margin-top:12px; padding-top:12px }
+  .counts svg { width:14px }
+  .pair { grid-template-columns:1fr; gap:12px }
+  .dialog-content { padding:19px }
+  .dialog-top h2 { font-size:21px }
+  .case-action { flex-direction:column; align-items:stretch }
+  .summary { gap:8px; flex-wrap:wrap }
+  footer { font-size:10px }
+  footer button { text-align:right }
+}
+@media (max-width:385px) {
+  .hero { background-position:center,91% 100% }
+  .hero-copy { padding:16px }
+  .hero p { max-width:65% }
+  .metrics { margin-inline:3px; gap:7px }
+  .metric { gap:7px; padding:11px 9px }
+  .metric-copy,.legend button { font-size:11px }
+  .panel { padding-inline:12px }
+  .legend button { gap:4px }
+  .lake-grid { grid-template-columns:1fr }
+  .chart-layout { gap:8px }
+}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after { animation:none!important; transition:none!important; scroll-behavior:auto!important }
+}
